@@ -1,32 +1,32 @@
 {
-  "syncedAt": "2026-12-02T01:37:59.817Z",
-  "total": 2075,
+  "syncedAt": "2026-12-03T06:35:31.117Z",
+  "total": 2077,
   "byCategory": {
-    "tool": 52,
-    "skill": 288,
-    "memory": 183,
-    "vision": 128,
-    "ui-skin": 172,
-    "mcp": 92,
+    "tool": 51,
+    "skill": 290,
+    "memory": 182,
+    "vision": 130,
+    "ui-skin": 171,
+    "mcp": 94,
     "orchestration": 65,
-    "cli-tui": 153,
-    "web": 204,
+    "cli-tui": 154,
+    "web": 203,
     "agent": 196,
-    "other": 542
+    "other": 541
   },
   "byInstallForm": {
-    "bundle": 1,
+    "bundle": 5,
     "repo": 0,
-    "client": 3,
-    "unknown": 2071
+    "client": 4,
+    "unknown": 2068
   },
   "byLanguage": {
-    "HTML": 29,
-    "Python": 203,
-    "TypeScript": 663,
+    "HTML": 30,
+    "Python": 205,
+    "TypeScript": 661,
     "Dart": 2,
     "Rust": 38,
-    "JavaScript": 985,
+    "JavaScript": 987,
     "C++": 3,
     "Shell": 17,
     "Go": 25,
@@ -35,22 +35,22 @@
     "other": 61,
     "Lua": 1,
     "Kotlin": 13,
-    "PowerShell": 8,
+    "PowerShell": 7,
     "C": 3,
     "jq": 1,
     "Objective-C++": 1,
     "Vue": 1,
     "C#": 6,
-    "Emacs Lisp": 1,
     "CSS": 1,
+    "Emacs Lisp": 1,
     "Jupyter Notebook": 1,
     "Roff": 1
   },
   "byStarBucket": {
-    "1000+": 179,
-    "200-999": 324,
-    "50-199": 596,
-    "10-49": 501,
-    "0-9": 475
+    "1000+": 181,
+    "200-999": 327,
+    "50-199": 597,
+    "10-49": 506,
+    "0-9": 466
   }
 }
