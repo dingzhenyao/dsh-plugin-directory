@@ -1,17 +1,17 @@
 {
-  "syncedAt": "2026-12-28T15:52:41.693Z",
+  "syncedAt": "2026-12-29T01:35:18.811Z",
   "total": 2097,
   "byCategory": {
     "tool": 58,
-    "skill": 299,
-    "memory": 187,
+    "skill": 300,
+    "memory": 188,
     "vision": 130,
     "ui-skin": 155,
     "mcp": 106,
-    "orchestration": 67,
+    "orchestration": 66,
     "cli-tui": 153,
     "web": 189,
-    "agent": 208,
+    "agent": 207,
     "other": 545
   },
   "byInstallForm": {
@@ -48,8 +48,8 @@
   "byStarBucket": {
     "1000+": 204,
     "200-999": 363,
-    "50-199": 690,
+    "50-199": 691,
     "10-49": 429,
-    "0-9": 411
+    "0-9": 410
   }
 }
