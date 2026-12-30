@@ -1,37 +1,37 @@
 {
-  "syncedAt": "2026-12-29T23:14:44.191Z",
+  "syncedAt": "2026-12-30T05:31:16.999Z",
   "total": 2098,
   "byCategory": {
     "tool": 55,
     "skill": 296,
-    "memory": 188,
-    "vision": 130,
-    "ui-skin": 159,
-    "mcp": 107,
-    "orchestration": 66,
+    "memory": 187,
+    "vision": 129,
+    "ui-skin": 158,
+    "mcp": 108,
+    "orchestration": 67,
     "cli-tui": 154,
     "web": 190,
-    "agent": 207,
+    "agent": 208,
     "other": 546
   },
   "byInstallForm": {
-    "bundle": 5,
+    "bundle": 6,
     "repo": 0,
     "client": 5,
-    "unknown": 2088
+    "unknown": 2087
   },
   "byLanguage": {
     "HTML": 33,
-    "Python": 220,
-    "TypeScript": 660,
+    "Python": 221,
+    "TypeScript": 658,
     "Dart": 2,
     "Rust": 49,
-    "JavaScript": 990,
+    "JavaScript": 991,
     "C++": 4,
     "Go": 24,
     "Shell": 13,
-    "Swift": 7,
     "Java": 6,
+    "Swift": 7,
     "other": 60,
     "Lua": 1,
     "Kotlin": 11,
@@ -48,8 +48,8 @@
   "byStarBucket": {
     "1000+": 204,
     "200-999": 353,
-    "50-199": 698,
-    "10-49": 432,
-    "0-9": 411
+    "50-199": 700,
+    "10-49": 431,
+    "0-9": 410
   }
 }
